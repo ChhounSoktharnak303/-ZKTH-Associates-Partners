@@ -1,0 +1,87 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "服务",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "headline": "柬埔寨专业会计与税务服务",
+    "subheadline": "帮助企业保持合规、优化税务并自信成长。",
+    "cta_contact": "联系我们",
+    "cta_services": "我们的服务"
+  },
+  "about": {
+    "title": "关于 ZKTH",
+    "description": "ZKTH专注于柬埔寨企业会计、税务、企业注册、CDC投资项目及合规咨询服务。"
+  },
+  "services": {
+    "title": "我们的服务",
+    "service1": {
+      "title": "退税核心优势",
+      "items": ["专业团队代办", "一站式服务", "提高通过率", "合法合规保障"]
+    },
+    "service2": {
+      "title": "税务审计应对",
+      "items": ["税务合规性", "合法避税", "降低税务风险"]
+    },
+    "service3": {
+      "title": "柬埔寨企业注销一站式服务",
+      "items": ["公司注销法律顾问", "税务局(GDT)税务清算证明", "商业部(MOC)企业注销证明", "ACAR监管注销证明", "海关总署进出口核销与注册注销证明", "柬埔寨发展理事会(CDC)注册注销证明", "其他相关政府部门注销证明书"]
+    },
+    "service4": {
+      "title": "柬埔寨CDC企业登记一站式服务(QIP)",
+      "items": ["免海关进口税（税率0%）", "免海关进口增值税10%（税率0%）", "免预交利润所得税1%", "最低税1%和利润所得税20%", "免盈利分配税", "执行政府部门登记批文"]
+    }
+  },
+  "whyus": {
+    "title": "为什么选择 ZKTH",
+    "stats": {
+      "team": "专业团队",
+      "compliance": "100%合规",
+      "service": "一站式服务",
+      "trusted": "企业信赖"
+    },
+    "values": {
+      "team": "50+",
+      "compliance": "100%",
+      "service": "1000+",
+      "trusted": "500+"
+    },
+    "labels": {
+      "team": "专家与员工",
+      "compliance": "合规保障",
+      "service": "完成项目",
+      "trusted": "满意客户"
+    }
+  },
+  "partners": {
+    "title": "合作伙伴"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "与我们的团队取得联系",
+    "telegram": "Telegram",
+    "telegram_desc": "通过Telegram直接联系我们",
+    "wechat": "微信",
+    "wechat_desc": "扫描二维码或搜索ID",
+    "wechat_id": "kterrence2006",
+    "wechat_hint": "点击查看二维码",
+    "wechat_popup_title": "扫码添加微信",
+    "wechat_popup_desc": "打开微信扫描二维码联系我们",
+    "facebook": "Facebook",
+    "facebook_desc": "在Facebook上关注我们",
+    "facebook_btn": "访问我们的页面",
+    "location": "办公地址",
+    "location_desc": "在Google Maps上查找我们",
+    "location_btn": "在Google Maps上查看",
+    "phone": "电话"
+  },
+  "footer": {
+    "description": "您在柬埔寨值得信赖的会计、税务和商业咨询服务合作伙伴。",
+    "quick_links": "快速链接",
+    "services": "服务项目",
+    "contact_info": "联系方式",
+    "copyright": "© 2026 ZKTH Accounting & Tax Services。保留所有权利。"
+  }
+}

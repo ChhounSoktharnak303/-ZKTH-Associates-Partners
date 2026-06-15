@@ -1,0 +1,87 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "headline": "Professional Accounting & Tax Solutions in Cambodia",
+    "subheadline": "Helping businesses stay compliant, optimize taxes, and grow with confidence.",
+    "cta_contact": "Contact Us",
+    "cta_services": "Our Services"
+  },
+  "about": {
+    "title": "About ZKTH",
+    "description": "Professional accounting, taxation, compliance, CDC registration, and business consulting company in Cambodia."
+  },
+  "services": {
+    "title": "Our Services",
+    "service1": {
+      "title": "Tax Refund Advantages",
+      "items": ["Professional Team Support", "One-Stop Service", "Higher Approval Rate", "Legal Compliance Protection"]
+    },
+    "service2": {
+      "title": "Tax Audit Support",
+      "items": ["Tax Compliance", "Legal Tax Planning", "Reduce Tax Risks"]
+    },
+    "service3": {
+      "title": "Cambodia Company Dissolution Service",
+      "items": ["Legal Advisory", "GDT Tax Clearance Certificate", "MOC Dissolution Certificate", "ACAR Deregistration Certificate", "Customs Deregistration Documents", "CDC Deregistration Certificate", "Other Government Certificates"]
+    },
+    "service4": {
+      "title": "CDC QIP Registration Service",
+      "items": ["0% Import Duty", "0% Import VAT", "Exemption from Prepayment Tax", "Incentives on Minimum and Profit Tax", "Dividend Distribution Tax Exemption", "Government Approval Support"]
+    }
+  },
+  "whyus": {
+    "title": "Why Choose ZKTH",
+    "stats": {
+      "team": "Professional Team",
+      "compliance": "100% Compliance",
+      "service": "One-Stop Service",
+      "trusted": "Trusted by Businesses"
+    },
+    "values": {
+      "team": "50+",
+      "compliance": "100%",
+      "service": "1000+",
+      "trusted": "500+"
+    },
+    "labels": {
+      "team": "Experts & Staff",
+      "compliance": "Guaranteed Compliance",
+      "service": "Projects Completed",
+      "trusted": "Happy Clients"
+    }
+  },
+  "partners": {
+    "title": "Our Cooperation Partners"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with our team",
+    "telegram": "Telegram",
+    "telegram_desc": "Reach us directly on Telegram",
+    "wechat": "WeChat",
+    "wechat_desc": "Scan QR code or search ID",
+    "wechat_id": "kterrence2006",
+    "wechat_hint": "Click to view QR Code",
+    "wechat_popup_title": "Scan to add on WeChat",
+    "wechat_popup_desc": "Open WeChat and scan the QR code to contact us",
+    "facebook": "Facebook",
+    "facebook_desc": "Follow us on Facebook",
+    "facebook_btn": "Visit Our Page",
+    "location": "Office Location",
+    "location_desc": "Find us on Google Maps",
+    "location_btn": "View on Google Maps",
+    "phone": "Phone"
+  },
+  "footer": {
+    "description": "Your trusted partner for accounting, tax, and business consulting services in Cambodia.",
+    "quick_links": "Quick Links",
+    "services": "Services",
+    "contact_info": "Contact Info",
+    "copyright": "© 2026 ZKTH Accounting & Tax Services. All rights reserved."
+  }
+}
